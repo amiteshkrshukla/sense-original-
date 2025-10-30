@@ -1,0 +1,12 @@
+{
+  "name": "ecommerce-monorepo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Unified repository for backend (Ecom_backend-master) and frontend (senseoriginal-frontend--main)",
+  "scripts": {
+    "dev:backend": "npm --prefix Ecom_backend-master run dev",
+    "dev:frontend": "npm --prefix senseoriginal-frontend--main run dev",
+    "start:backend": "npm --prefix Ecom_backend-master start",
+    "build:frontend": "npm --prefix senseoriginal-frontend--main run build"
+  }
+}
